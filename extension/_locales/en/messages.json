@@ -1,10 +1,19 @@
 {
-  "description": { "message": "Pure black dark mode for every website, with accents in your color." },
-  "on": { "message": "Dark mode" },
-  "site": { "message": "On this site" },
-  "accents": { "message": "Color accents here" },
-  "hue": { "message": "Accent color" },
-  "brightness": { "message": "Brightness" },
-  "contrast": { "message": "Contrast" },
-  "unavailable": { "message": "This page can't be changed. If you just installed TrueBlack, reload it." }
+  "description": {"message": "Pure black dark mode for every website, with accents in your color."},
+  "on": {"message": "Dark mode"},
+  "site": {"message": "On this site"},
+  "accents": {"message": "Color accents here"},
+  "hue": {"message": "Accent color"},
+  "brightness": {"message": "Brightness"},
+  "contrast": {"message": "Contrast"},
+  "unavailable": {"message": "This page can't be changed. If you just installed TrueBlack, reload it."},
+  "pixels": {"message": "of this page is pure black"},
+  "pixelsHint": {"message": "On an OLED screen, those pixels are off."},
+  "shortcut": {"message": "Turn dark mode on or off on this site"},
+  "violet": {"message": "Violet"},
+  "pink": {"message": "Pink"},
+  "amber": {"message": "Amber"},
+  "mint": {"message": "Mint"},
+  "sky": {"message": "Sky"},
+  "red": {"message": "Red"}
 }

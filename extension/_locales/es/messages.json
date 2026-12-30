@@ -1,10 +1,19 @@
 {
-  "description": { "message": "Modo oscuro negro puro para cualquier web, con detalles en tu color." },
-  "on": { "message": "Modo oscuro" },
-  "site": { "message": "En este sitio" },
-  "accents": { "message": "Detalles de color aquí" },
-  "hue": { "message": "Color de los detalles" },
-  "brightness": { "message": "Brillo" },
-  "contrast": { "message": "Contraste" },
-  "unavailable": { "message": "Esta página no se puede cambiar. Si acabas de instalar TrueBlack, recárgala." }
+  "description": {"message": "Modo oscuro negro puro para cualquier web, con detalles en tu color."},
+  "on": {"message": "Modo oscuro"},
+  "site": {"message": "En este sitio"},
+  "accents": {"message": "Detalles de color aquí"},
+  "hue": {"message": "Color de los detalles"},
+  "brightness": {"message": "Brillo"},
+  "contrast": {"message": "Contraste"},
+  "unavailable": {"message": "Esta página no se puede cambiar. Si acabas de instalar TrueBlack, recárgala."},
+  "pixels": {"message": "de esta página es negro puro"},
+  "pixelsHint": {"message": "En una pantalla OLED, esos píxeles están apagados."},
+  "shortcut": {"message": "Encender o apagar el modo oscuro en este sitio"},
+  "violet": {"message": "Violeta"},
+  "pink": {"message": "Rosa"},
+  "amber": {"message": "Ámbar"},
+  "mint": {"message": "Menta"},
+  "sky": {"message": "Celeste"},
+  "red": {"message": "Rojo"}
 }

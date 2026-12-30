@@ -1,16 +1,16 @@
 <p align="center"><strong>English</strong> | <a href="README.es.md">Español</a></p>
 
-![Every site, true black: a white page turning black](docs/demo.webp)
+![Every site, true black: black spreads over a white page while the panel's meter goes from 0% to 59%](docs/demo.webp)
 
 <h1 align="center">TrueBlack</h1>
 
 <p align="center"><strong>Real #000 dark mode for every website, with links in your color.</strong><br>
-Made for OLED screens and late nights. 9 KB of code you can read in five minutes.</p>
+A 10 KB download, made for OLED screens and late nights.</p>
 
 <p align="center">
   <a href="https://github.com/brunooyb/TrueBlack/releases/latest"><img src="https://img.shields.io/github/v/release/brunooyb/TrueBlack?color=8a3fb0&label=release" alt="Latest release"></a>
   <img src="https://img.shields.io/badge/Chrome_%C2%B7_Edge-Manifest_V3-8a3fb0" alt="Chrome and Edge, Manifest V3">
-  <img src="https://img.shields.io/badge/dependencies-0-8a3fb0" alt="No dependencies">
+  <img src="https://img.shields.io/badge/size-10_KB-8a3fb0" alt="10 KB">
   <a href="LICENSE"><img src="https://img.shields.io/badge/license-MIT-8a3fb0" alt="MIT license"></a>
 </p>
 
@@ -19,13 +19,18 @@ Made for OLED screens and late nights. 9 KB of code you can read in five minutes
 ## Why you'll like it
 
 - 🖤 **Black, not gray.** White pages become pure #000, so OLED pixels switch off.
-- 🎨 **Your accent color.** Links, selection and scrollbar in any color you pick.
+- 📊 **A live black meter.** See how much of the page is pure black, measured from the real picture on your screen.
+- 🪶 **10 KB, all of it.** About 86 times smaller than Dark Reader's download.
+- ✨ **Black that spreads.** Turning it on or off sweeps across the page in a circle.
+- 🎨 **Your accent color.** Links, selection and scrollbar in one of six colors, or any other.
 - 🖼️ **Photos and videos stay natural.** Only the page changes.
 - 🌗 **Leaves dark sites alone.** If a page is already dark, TrueBlack steps aside.
-- 📌 **Remembers every site.** Switch it off, or just its colors, wherever you like.
+- 📌 **Remembers every site.** Press <kbd>Alt</kbd>+<kbd>Shift</kbd>+<kbd>D</kbd> to switch one on or off.
 - 🔒 **Private.** No tracking, no account, no requests. Your settings stay in your browser.
 
-![Your color, your sites: the TrueBlack panel and the same page with four accents](docs/color.png)
+![See how much of your screen is off: the panel with its meter, six accents and a switch for every site](docs/panel.png)
+
+![10 KB, that's it: TrueBlack next to Dark Reader's 859 KB, areas to scale](docs/size.png)
 
 ## Install
 
@@ -44,21 +49,22 @@ If your nights got darker, a ⭐ helps other people find it.
 <summary><strong>Why does it ask to read all websites?</strong></summary>
 
 It has to add its style to every page you visit. It looks at background colors to tell whether a page is already dark,
-and sends nothing anywhere. It's all in [`dark.js`](extension/dark.js).
+and sends nothing anywhere. When you open the panel, it also takes a picture of the tab to count its black pixels; the
+picture never leaves the panel and isn't saved. It's all in the [`extension`](extension) folder, not minified.
 </details>
 
 <details>
 <summary><strong>How does it compare to Dark Reader?</strong></summary>
 
 [Dark Reader](https://github.com/darkreader/darkreader) analyzes each page's colors and has far more options and fixes
-for individual sites. TrueBlack inverts the page with a single filter and puts photos back: simpler, much smaller, and
-always pure black. If a site looks wrong here, Dark Reader may handle it better.
+for individual sites. TrueBlack inverts the page with a single filter and puts photos back: simpler, much smaller (10 KB
+against 859 KB for Dark Reader 4.9.138's Chrome file), and always pure black. If a site looks wrong here, Dark Reader may handle it better.
 </details>
 
 <details>
 <summary><strong>Something looks wrong on a site</strong></summary>
 
-Images set as backgrounds in a site's stylesheet can come out inverted. Turn off **On this site** in the panel and
+Small or repeating background images, and photos added as you scroll, can come out inverted. Turn off **On this site** in the panel and
 [open an issue](https://github.com/brunooyb/TrueBlack/issues) with the address. Browser pages such as settings and the
 extension store can't be changed by any extension.
 </details>

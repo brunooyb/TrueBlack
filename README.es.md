@@ -1,21 +1,27 @@
 <p align="center"><a href="README.md">English</a> | <strong>Español</strong></p>
 
-![Una página blanca que se vuelve negra](docs/demo.webp)
+![El negro se extiende sobre una página blanca y el medidor pasa de 0 % a 59 %](docs/demo.webp)
 
 <h1 align="center">TrueBlack</h1>
 
-<p align="center"><strong>Modo oscuro negro puro (#000) para cualquier web, con los enlaces en tu color.</strong></p>
+<p align="center"><strong>Modo oscuro negro puro (#000) para cualquier web, con los enlaces en tu color.</strong><br>
+Pesa 10 KB.</p>
 
 <h3 align="center"><a href="https://github.com/brunooyb/TrueBlack/releases/latest/download/TrueBlack.zip">⬇ Descargar para Chrome y Edge</a></h3>
 
 - 🖤 **Negro, no gris.** Ideal para pantallas OLED.
+- 📊 **Medidor en vivo:** cuánto de la página es negro puro.
+- 🪶 **10 KB en total,** unas 86 veces menos que la descarga de Dark Reader.
+- ✨ **Transición circular** al encender o apagar.
 - 🎨 **Tu color** en enlaces, selección y barra de desplazamiento.
 - 🖼️ **Fotos y videos naturales.** Solo cambia la página.
 - 🌗 **No toca las webs que ya son oscuras.**
-- 📌 **Recuerda cada sitio** donde lo apagaste, o donde quitaste los colores.
+- 📌 **Recuerda cada sitio.** Enciéndelo o apágalo con <kbd>Alt</kbd>+<kbd>Mayús</kbd>+<kbd>D</kbd>.
 - 🔒 **Privado.** Sin cuentas, rastreo ni conexiones. Interfaz en español e inglés.
 
-![El panel y la misma página con cuatro colores](docs/color.png)
+![El panel con el medidor, seis colores y un interruptor por sitio](docs/panel.png)
+
+![TrueBlack, 10 KB, junto a Dark Reader, 859 KB, con áreas a escala](docs/size.png)
 
 ## Instalar
 
