@@ -20,7 +20,7 @@ A 10 KB download, made for OLED screens and late nights.</p>
 
 - 🖤 **Black, not gray.** White pages become pure #000, so OLED pixels switch off.
 - 📊 **A live black meter.** See how much of the page is pure black, measured from the real picture on your screen.
-- 🪶 **10 KB, all of it.** About 86 times smaller than Dark Reader's download.
+- 🪶 **10 KB, all of it.** Over 80× lighter than Dark Reader.
 - ✨ **Black that spreads.** Turning it on or off sweeps across the page in a circle.
 - 🎨 **Your accent color.** Links, selection and scrollbar in one of six colors, or any other.
 - 🖼️ **Photos and videos stay natural.** Only the page changes.
@@ -30,7 +30,7 @@ A 10 KB download, made for OLED screens and late nights.</p>
 
 ![See how much of your screen is off: the panel with its meter, six accents and a switch for every site](docs/panel.png)
 
-![10 KB, that's it: TrueBlack next to Dark Reader's 859 KB, areas to scale](docs/size.png)
+![10 KB, that's it: TrueBlack next to Dark Reader's 860 KB, areas to scale](docs/size.png)
 
 ## Install
 
@@ -58,7 +58,7 @@ picture never leaves the panel and isn't saved. It's all in the [`extension`](ex
 
 [Dark Reader](https://github.com/darkreader/darkreader) analyzes each page's colors and has far more options and fixes
 for individual sites. TrueBlack inverts the page with a single filter and puts photos back: simpler, much smaller (10 KB
-against 859 KB for Dark Reader 4.9.138's Chrome file), and always pure black. If a site looks wrong here, Dark Reader may handle it better.
+against 860 KB for Dark Reader 4.9.138's Chrome file), and always pure black. If a site looks wrong here, Dark Reader may handle it better.
 </details>
 
 <details>

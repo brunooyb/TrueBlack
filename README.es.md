@@ -11,7 +11,7 @@ Pesa 10 KB.</p>
 
 - 🖤 **Negro, no gris.** Ideal para pantallas OLED.
 - 📊 **Medidor en vivo:** cuánto de la página es negro puro.
-- 🪶 **10 KB en total,** unas 86 veces menos que la descarga de Dark Reader.
+- 🪶 **10 KB en total,** más de 80 veces más liviana que Dark Reader.
 - ✨ **Transición circular** al encender o apagar.
 - 🎨 **Tu color** en enlaces, selección y barra de desplazamiento.
 - 🖼️ **Fotos y videos naturales.** Solo cambia la página.
@@ -21,7 +21,7 @@ Pesa 10 KB.</p>
 
 ![El panel con el medidor, seis colores y un interruptor por sitio](docs/panel.png)
 
-![TrueBlack, 10 KB, junto a Dark Reader, 859 KB, con áreas a escala](docs/size.png)
+![TrueBlack, 10 KB, junto a Dark Reader, 860 KB, con áreas a escala](docs/size.png)
 
 ## Instalar
 
