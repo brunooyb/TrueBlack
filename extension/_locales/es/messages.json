@@ -1,0 +1,10 @@
+{
+  "description": { "message": "Modo oscuro negro puro para cualquier web, con detalles en tu color." },
+  "on": { "message": "Modo oscuro" },
+  "site": { "message": "En este sitio" },
+  "accents": { "message": "Detalles de color aquí" },
+  "hue": { "message": "Color de los detalles" },
+  "brightness": { "message": "Brillo" },
+  "contrast": { "message": "Contraste" },
+  "unavailable": { "message": "Esta página no se puede cambiar. Si acabas de instalar TrueBlack, recárgala." }
+}

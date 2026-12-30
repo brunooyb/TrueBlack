@@ -1,0 +1,10 @@
+const assert = require('assert');
+const { DEF, css, isDark } = require('./extension/dark.js');
+assert(css(DEF).includes(':where(html) { background: #fff; }'));
+assert(/color: rgb\(\d+ \d+ \d+\) !important/.test(css(DEF)));
+assert(isDark([15, 15, 15, 255]) && !isDark([255, 255, 255, 255]) && !isDark([0, 0, 0, 0]));
+const plain = css(DEF, false);
+assert(css(DEF).includes('accent-color') && !plain.includes('accent-color') && plain.includes('filter: invert(1)'));
+const [en, es] = ['en', 'es'].map(l => Object.keys(require(`./extension/_locales/${l}/messages.json`)).join());
+assert.equal(en, es);
+console.log('OK');

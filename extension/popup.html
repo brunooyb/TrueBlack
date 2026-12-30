@@ -1,0 +1,32 @@
+<!doctype html>
+<meta charset="utf-8">
+<style>
+  :root { --accent: hsl(265 100% 76%); }
+  body { width: 264px; margin: 0; padding: 18px; box-sizing: border-box; font: 14px/1.3 system-ui; background: #000; color: #f2f0f7; }
+  header { display: flex; align-items: center; gap: 10px; font-size: 16px; font-weight: 650; padding-bottom: 14px; margin-bottom: 6px; border-bottom: 1px solid #221d2b; }
+  header img { width: 24px; height: 24px; }
+  label { display: flex; justify-content: space-between; align-items: center; gap: 12px; min-height: 40px; }
+  label.range { display: block; padding: 8px 0 4px; }
+  input { accent-color: var(--accent); }
+  input:focus-visible { outline: 2px solid var(--accent); outline-offset: 3px; }
+  input[type=checkbox] { appearance: none; flex: none; width: 38px; height: 22px; margin: 0; border-radius: 11px; background: #37313f; position: relative; cursor: pointer; transition: background .15s; }
+  input[type=checkbox]::after { content: ""; position: absolute; inset: 3px auto 3px 3px; width: 16px; border-radius: 50%; background: #fff; transition: transform .15s; }
+  input[type=checkbox]:checked { background: var(--accent); }
+  input[type=checkbox]:checked::after { transform: translateX(16px); background: #000; }
+  input[type=checkbox]:disabled { opacity: .4; cursor: default; }
+  input[type=range] { display: block; width: 100%; margin: 10px 0 0; cursor: pointer; }
+  #hue { appearance: none; height: 8px; border-radius: 4px; background: linear-gradient(90deg in hsl longer hue, hsl(0 100% 76%), hsl(360 100% 76%)); }
+  #hue::-webkit-slider-thumb { appearance: none; width: 18px; height: 18px; border-radius: 50%; background: var(--accent); border: 3px solid #fff; }
+  p { margin: 4px 0 8px; font-size: 12px; color: #a59fb1; }
+  @media (prefers-reduced-motion: reduce) { input, input::after { transition: none !important; } }
+</style>
+<header><img src="icons/48.png" alt="">TrueBlack</header>
+<label><span data-i18n="on"></span><input type="checkbox" id="on"></label>
+<label><span data-i18n="site"></span><input type="checkbox" id="site"></label>
+<label><span data-i18n="accents"></span><input type="checkbox" id="accents"></label>
+<p id="unavailable" data-i18n="unavailable" hidden></p>
+<label class="range"><span data-i18n="hue"></span><input type="range" id="hue" min="0" max="360"></label>
+<label class="range"><span data-i18n="brightness"></span><input type="range" id="brightness" min="50" max="130"></label>
+<label class="range"><span data-i18n="contrast"></span><input type="range" id="contrast" min="60" max="120"></label>
+<script src="dark.js"></script>
+<script src="popup.js"></script>

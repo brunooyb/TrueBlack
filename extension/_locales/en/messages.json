@@ -1,0 +1,10 @@
+{
+  "description": { "message": "Pure black dark mode for every website, with accents in your color." },
+  "on": { "message": "Dark mode" },
+  "site": { "message": "On this site" },
+  "accents": { "message": "Color accents here" },
+  "hue": { "message": "Accent color" },
+  "brightness": { "message": "Brightness" },
+  "contrast": { "message": "Contrast" },
+  "unavailable": { "message": "This page can't be changed. If you just installed TrueBlack, reload it." }
+}
