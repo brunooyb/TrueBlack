@@ -1,6 +1,6 @@
 <p align="center"><a href="README.md">English</a> | <strong>Español</strong></p>
 
-![El negro se extiende sobre una página blanca y el medidor pasa de 0 % a 59 %](docs/demo.webp)
+![El negro se extiende sobre una página blanca y el medidor pasa de 0 % a 59 %](docs/demo.es.webp)
 
 <h1 align="center">TrueBlack</h1>
 
@@ -19,9 +19,9 @@ Pesa 10 KB.</p>
 - 📌 **Recuerda cada sitio.** Enciéndelo o apágalo con <kbd>Alt</kbd>+<kbd>Mayús</kbd>+<kbd>D</kbd>.
 - 🔒 **Privado.** Sin cuentas, rastreo ni conexiones. Interfaz en español e inglés.
 
-![El panel con el medidor, seis colores y un interruptor por sitio](docs/panel.png)
+![El panel con el medidor, seis colores y un interruptor por sitio](docs/panel.es.png)
 
-![TrueBlack, 10 KB, junto a Dark Reader, 860 KB, con áreas a escala](docs/size.png)
+![TrueBlack, 10 KB, junto a Dark Reader, 860 KB, con áreas a escala](docs/size.es.png)
 
 ## Instalar
 
