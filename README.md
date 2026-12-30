@@ -34,10 +34,12 @@ A 10 KB download, made for OLED screens and late nights.</p>
 
 ## Install
 
+![How to install TrueBlack: download and unzip, turn on Developer mode, load the folder](docs/install.webp)
+
 It isn't in the Chrome Web Store yet, so it takes a minute:
 
 1. **[Download TrueBlack.zip](https://github.com/brunooyb/TrueBlack/releases/latest/download/TrueBlack.zip)** and unzip it somewhere you'll keep it.
-2. Open `chrome://extensions` (or `edge://extensions`) and turn on **Developer mode**.
+2. Open `chrome://extensions` (or `edge://extensions`, `brave://extensions`, `opera://extensions`) and turn on **Developer mode**.
 3. Click **Load unpacked** and choose the `TrueBlack` folder.
 4. Reload the tabs you already had open.
 
@@ -70,9 +72,10 @@ extension store can't be changed by any extension.
 </details>
 
 <details>
-<summary><strong>Does it work in Firefox?</strong></summary>
+<summary><strong>Which browsers does it work in?</strong></summary>
 
-It hasn't been tested there. Chrome and Edge are the ones it's made for.
+It's made for Chrome and Edge. Brave and Opera take the same extensions and install the same way, but it hasn't been
+tested there yet. It isn't available for Firefox or Safari.
 </details>
 
 ## Contributing

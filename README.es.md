@@ -25,10 +25,14 @@ Pesa 10 KB.</p>
 
 ## Instalar
 
+![Cómo instalar TrueBlack: descarga y descomprime, activa el modo de desarrollador, carga la carpeta](docs/install.es.webp)
+
 1. **[Descarga TrueBlack.zip](https://github.com/brunooyb/TrueBlack/releases/latest/download/TrueBlack.zip)** y descomprímelo en una carpeta que vayas a conservar.
-2. Abre `chrome://extensions` (o `edge://extensions`) y activa el **Modo de desarrollador**.
+2. Abre `chrome://extensions` (o `edge://extensions`, `brave://extensions`, `opera://extensions`) y activa el **Modo de desarrollador**.
 3. Pulsa **Cargar descomprimida** y elige la carpeta `TrueBlack`.
 4. Recarga las pestañas que ya tenías abiertas.
+
+Brave y Opera usan las mismas extensiones, pero todavía no la probé ahí. No está para Firefox ni Safari.
 
 ¿Una web se ve mal? Apaga **En este sitio** y [cuéntalo aquí](https://github.com/brunooyb/TrueBlack/issues).
 
